@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #0f0f0f;
+  --color-card: #1a1a1a;
+  --color-accent: #dc2626;
+  --color-accent-dark: #991b1b;
+  --color-danger: #ef4444;
+  --color-border: #2d2d2d;
+  --color-text: #f3f4f6;
+  --color-text-secondary: #9ca3af;
+}
+
+body {
+  font-family: ui-sans-serif, -apple-system, system-ui, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
+  color: var(--color-text);
+  background: var(--color-bg);
+  min-height: calc(var(--vh, 1vh) * 100);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.h-full-vh {
+  height: calc(var(--vh, 1vh) * 100);
+  min-height: calc(var(--vh, 1vh) * 100);
+}
+
+.card {
+  @apply bg-[var(--color-card)] rounded-2xl shadow-lg p-6 border border-[var(--color-border)];
+}
+
+.accent-text {
+  color: var(--color-accent);
+}
+
+.button {
+  @apply bg-gradient-to-r from-red-600 to-red-700 text-white font-semibold rounded-lg shadow hover:from-red-700 hover:to-red-800 transition;
+}
+
+.input-field {
+  @apply w-full px-4 py-3 rounded-lg border border-[var(--color-border)] focus:outline-none focus:ring-2 focus:ring-red-500 text-base shadow-sm transition;
+  background: var(--color-card);
+  color: var(--color-text);
+}
+
+.auth-button {
+  @apply w-full py-2 rounded-lg text-white font-semibold button hover:opacity-90 transition-opacity;
+}
+
+.link-text {
+  @apply text-red-400 hover:text-red-300 hover:underline cursor-pointer font-medium;
+}
+
+.fade-in {
+  @apply transition-opacity duration-300 ease-in;
+  opacity: 1;
+}
+
+.fade-out {
+  @apply transition-opacity duration-300 ease-out;
+  opacity: 0;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: var(--color-card);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 8px;
+}
